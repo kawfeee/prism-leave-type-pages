@@ -35,12 +35,13 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  padding-top: 11px;
 }
 
 .leave-title {
   font-size: 14px;
   font-weight: 500;
-  color: #28303F;
+  color: #4B5563;
   margin: 0;
   line-height: 1.3;
   text-align: left;
@@ -49,7 +50,7 @@
 .leave-days {
   font-size: 20px;
   font-weight: 700;
-  color: #28303F;
+  color: #202224;
   margin: 0;
   line-height: 1.2;
   text-align: left;
@@ -59,18 +60,23 @@
   position: absolute;
   top: 12px;
   right: 12px;
-  width: 24px;
-  height: 24px;
-  background-color: #4A90E2;
-  border-radius: 50%;
+  width: 22px;
+  height: 22px;
   display: flex;
   align-items: center;
   justify-content: center;
   transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.leave-action-button img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  padding-top: 60px;
 }
 
 .leave-action-button:hover {
-  background-color: #357ABD;
   transform: scale(1.1);
 }
 

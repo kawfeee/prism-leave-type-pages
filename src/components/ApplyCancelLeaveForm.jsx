@@ -4,6 +4,7 @@ import datePickerIcon from "../assets/svg/datePicker.svg";
 import viewPolIcon from "../assets/svg/viewPol.svg";
 import addLLIcon from "../assets/svg/addLL.svg";
 import noteIcon from "../assets/svg/note.svg";
+import noteCloseIcon from "../assets/svg/noteClose.svg";
 import applyCancelIcon from "../assets/svg/applyCancel.svg";
 
 import { useNavigate } from "react-router-dom";
@@ -124,6 +125,7 @@ const ApplyCancelLeaveForm = ({ onSubmit, onCancel, initialLeaveType }) => {
             aria-label="Show note"
           >
             <img src={noteIcon} alt="" />
+            <span className="acl-note-label">Note</span>
           </button>
 
           {showNote && (
@@ -137,7 +139,7 @@ const ApplyCancelLeaveForm = ({ onSubmit, onCancel, initialLeaveType }) => {
                     aria-label="Close note"
                     onClick={() => setShowNote(false)}
                   >
-                    ×
+                    <img src={noteCloseIcon} alt="Close" />
                   </button>
                 </div>
                 <p>
